@@ -1,0 +1,90 @@
+.head-section {
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    height: 100vh;
+    width: 100%;
+    top: 0;
+}
+
+.nav-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.image {
+    height: 40px;
+    width: 50px;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    list-style-type: none;
+    padding-left: 0px;
+    text-align: center;
+    gap: 20px;
+    margin: 0px;
+}
+
+@media(min-width:992px) {
+    .nav-links {
+        display: flex;
+        flex-direction: row;
+        width: auto;
+        margin-left: auto;
+        justify-content: flex-end;
+    }
+}
+
+.nav-link {
+    text-decoration: none;
+    font-size: 16px;
+    font-family: "Roboto";
+    color: #323f4b;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.nav {
+    margin: 8px 0;
+}
+
+.banner {
+    text-align: center;
+}
+
+.banner-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-banner-bg.png");
+    background-size: cover;
+    align-items: center;
+    text-align: center;
+    height: 576px;
+    width: 570px;
+}
+
+.head {
+    color: white;
+    font-family: "Roboto";
+}
+
+.button {
+    background-color: #1a2137;
+    color: white;
+    border: none;
+    height: 40px;
+    width: 80px;
+    border-radius: 5px;
+}
